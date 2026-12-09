@@ -1,0 +1,8 @@
+                                                   The Jenner System             10:25 Wednesday, December 9, 2026     1
+
+                                  Obs    empid    ename    salary    dept          DOJ
+
+                                   1       4      Ryan      729.1    HR      30JUL2012
+                                   2       5      Gary      843.2    FIN     06AUG2000
+                                   3       8      Rasmi     722.5    FIN     13SEP2014
+

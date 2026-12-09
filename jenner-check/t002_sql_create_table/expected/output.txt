@@ -1,0 +1,13 @@
+                                                   The Jenner System             10:25 Wednesday, December 9, 2026     1
+
+                                      Obs    id    name      salary    departament
+
+                                       1     1     Rick       633.3     IT
+                                       2     2     Dan        515.2     OPERATIO
+                                       3     3     Mike       611.5     IT
+                                       4     4     Ryan       729.1     HR
+                                       5     5     Gary       843.2     FINANCE
+                                       6     6     Tusar      578.6     IT
+                                       7     7     Pranab     632.8     OPERATIO
+                                       8     8     Rasmi      722.5     FINANCE
+
