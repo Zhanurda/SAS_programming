@@ -1,0 +1,13 @@
+                                                   The Jenner System             10:25 Wednesday, December 9, 2026     1
+
+                             Obs    empid    name         salary    DEPT
+
+                              1       1      RICK         623.30    Information Technology
+                              2       2      DAN          515.20    Operations
+                              3       3      MIKE         611.50    Information Technology
+                              4       4      RYAN         729.10    HR
+                              5       5      GARY         843.25    FIN
+                              6       6      TUSAR        578.60    Information Technology
+                              7       7      PRANDAB      632.80    Operations
+                              8       8      RASMI        722.50    FIN
+

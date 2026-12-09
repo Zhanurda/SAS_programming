@@ -1,0 +1,39 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data empdat;
+5          input empid ename $ salary dept $ DOJ date9.;
+6          label id ='Employee Id';
+7          Format DOJ date9.;
+8          datalines;
+17         ;
+NOTE: DATA WORK.EMPDAT
+
+NOTE: Variable id is uninitialized.
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.EMPDAT has 8 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18         Data empdat1;
+19         Set empdat;
+20         if salary > 650;
+21         proc print data =empdat1;
+NOTE: DATA WORK.EMPDAT1
+
+
+NOTE: There were 8 observations read from the data set WORK.EMPDAT.
+NOTE: The data set WORK.EMPDAT1 has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+22         run;
+NOTE: PROC PRINT data=WORK.EMPDAT1
+
+
+NOTE: There were 3 observations read from the data set WORK.EMPDAT1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

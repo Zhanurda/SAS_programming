@@ -1,0 +1,34 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4           DATA Employee;
+5            INPUT empid name $ salary DEPT $ ;
+6
+7           DATALINES;
+16          ;
+NOTE: DATA WORK.EMPLOYEE
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.EMPLOYEE has 8 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17          proc format ;
+18          value $dep 'IT' = 'Information Technology'
+19                 'OPS' = 'Operations' ;
+20          RUN;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format $DEP has been output.
+21              PROC PRINT DATA = Employee;
+22              format name $upcase9. DEPT $dep.;
+23          run;
+NOTE: PROC PRINT data=WORK.EMPLOYEE
+
+
+NOTE: There were 8 observations read from the data set WORK.EMPLOYEE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

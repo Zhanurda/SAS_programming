@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_create_table",
+  "source_file": "zadacha 10.sas",
+  "source_blob_sha": "89d1bde094ee9dd9b966736dc6f889815fd5be38",
+  "source_commit": "a7f07b48e273ea35cd1bd6d857fdfa1335a28864",
+  "notes": "Verbatim fragment of the script; separators between exercises removed, inline datalines unchanged."
+}

@@ -1,0 +1,35 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data TEMP;
+5          input id $ name $ salary departament $ ;
+6          datalines;
+15         ;
+16         RUN;
+NOTE: DATA WORK.TEMP
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.TEMP has 8 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17         PROC SQL;
+18         CREATE TABLE EMPLOYEES AS
+19         SELECT * FROM TEMP;
+20         QUIT
+21         ;
+22         proc print data = EMPLOYEES;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.EMPLOYEES created, with 8 rows and 4 columns.
+NOTE: PROC SQL statement used.
+23         run;
+NOTE: PROC PRINT data=WORK.EMPLOYEES
+
+
+NOTE: There were 8 observations read from the data set WORK.EMPLOYEES.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

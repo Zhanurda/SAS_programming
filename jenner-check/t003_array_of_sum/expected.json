@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-09T10:30:00Z",
+  "_captured_run_id": "r_2408d17bce89484cb2e0439ab1dfb3a8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ARRAY_EXAMPLE_OF has 2 observations and 7 variables.",
+    "NOTE: There were 2 observations read from the data set WORK.ARRAY_EXAMPLE_OF."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
